@@ -1,0 +1,37 @@
+.doctor-list {
+  margin-top: 20px;
+  padding: 20px;
+  display:inline-block;
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0px 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.doctor-list h2 {
+  margin-bottom: 15px;
+  color: #1e293b;
+}
+
+.doctor-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.doctor-table th,td {
+  color: rgb(9, 9, 9);
+  padding: 12px;
+  text-align: center;
+}
+
+.delete-btn {
+  background-color: #dc2626;
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.delete-btn:hover {
+  background-color: #b91c1c;
+}

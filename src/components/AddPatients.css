@@ -1,0 +1,40 @@
+.add-patient-form{
+    width:300px;
+    padding:20px;
+    border-radius: 10px;
+    box-shadow: 0px 2px 8px rgba(0, 0, 0, 0.1);
+    gap:10px;
+}
+
+.form-row {
+  display: flex;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.form-row input{
+    flex:1;   
+    border-radius:5px;
+}
+
+.form-row label {
+  width: 150px;
+}
+
+.add-patient-form button{
+    display: block;
+    padding: 7px;
+    margin:15px auto;
+
+    border: none;
+    border-radius: 5px;
+
+    background-color:#118a80;
+    color:white;
+
+}
+.error {
+  color: red;
+  font-size: 12px;
+  margin-left: 10px;
+}

@@ -1,0 +1,27 @@
+.header {
+  height: 70px;
+  background: #118A80;
+  color: white;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  padding: 0 30px;
+
+}
+
+.header h1 {
+  margin: 0;
+  font-size: 28px;
+}
+
+.login-btn{
+    background-color: white;
+    padding:5px;
+    border-radius:5px;
+
+    cursor:pointer;
+}
+
+
